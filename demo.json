@@ -1,0 +1,48 @@
+{
+  "case": "synthetic selective missingness",
+  "decision": {
+    "manifestDigest": "abf42019ae99b54bc7e868c3071a1bfe366c025fb0377a9dbe0226990f7980bc",
+    "manifestSize": 8,
+    "A": {
+      "observed": 8,
+      "correct": 6,
+      "coverage": 1,
+      "observedAccuracy": 0.75,
+      "bounds": {
+        "lowerNumerator": 6,
+        "upperNumerator": 6,
+        "denominator": 8
+      }
+    },
+    "B": {
+      "observed": 3,
+      "correct": 3,
+      "coverage": 0.375,
+      "observedAccuracy": 1,
+      "bounds": {
+        "lowerNumerator": 3,
+        "upperNumerator": 8,
+        "denominator": 8
+      }
+    },
+    "paired": {
+      "n": 3,
+      "coverage": 0.375,
+      "wins": 0,
+      "losses": 1,
+      "bothCorrect": 2,
+      "bothWrong": 0,
+      "accuracyA": 0.6666666666666666,
+      "accuracyB": 1,
+      "adequate": false,
+      "leader": "HOLD"
+    },
+    "fullManifestLeader": "HOLD",
+    "ruleIds": [
+      "PC-IDENTITY-1",
+      "PC-COVERAGE-1",
+      "PC-DECISION-1"
+    ],
+    "limitations": "Descriptive bounds only; no missingness, significance, causality or deployment claim."
+  }
+}

@@ -1,0 +1,654 @@
+{
+  "contract": "7275af60a2cefdf933a758d98472a8aff42d02a35fb64a11d137cc74b3d175b9",
+  "sources": {
+    "box": "0bbf64ea91f2b54344f3a844e5b148a3a7345fc76ee427bbcbdd87ed26a055ba",
+    "core": "3efbcb0b2d277bd253eaa7246b849a9f7c0823beb80183e2be2871acbb3ddd0e",
+    "cli": "42cbc72f1e17920ac745d310940dfcb8679335fc9607b94d001a9be76a804700",
+    "mcp": "efa7237468e0d5e988074ab8434ac4c62dd7fd93833510004a0b94232db67ee4",
+    "tools": "4e8992f262a374ef70e6f86ea31290e7f219bc3e08e204ea24c94045415defa3"
+  },
+  "runs": [
+    {
+      "add": [],
+      "pin": {
+        "sha256": "036db459575a362d40038b34746e32098794b4d45d96c4ed25d3df01d299a9b7",
+        "stateRoot": "sha256-62c27fcecd053601890b1e617dc2f8eb8239e538af97c7bf176f4b1fb797cc34",
+        "bytes": 5951,
+        "chunks": 4
+      },
+      "queries": {
+        "verify": {
+          "request": {
+            "query": "knolo verify",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-4aff00fd485879bdae0aa4457ca27999b52c0a2f21726d347a7f4fa083a872f4",
+              "excerpt": "source: skills/core/SKILL.md\nlocator: lines 5-20\n\n# Knolo core\nAgents use `@knolo/core` to pack, mount, and verify knowledge they share.\nThe image is a portable file. The pin is its digest. A receipt is an\nintegrity check. It does not mean a claim is proven.\n\n**Package `6.2.7`.** The Version 4 contract remains the pack surface: v4\npacks, analyzer profiles, deterministic retrieval plans, verifiable receipts,\nevidence spans, and TrustBench conformance. `6.2.1` adds optional `textQuery`\nplans. A plan with `textQuery` matches whole words. An EQL `SEARCH` plan\nwithout `textQuery` still requires every term as a substring, in object id\norder. `6.2.2` adds the direct exchange and capsule helpers used by\n`@knolo/exchange`. `6.2.3` adds the optional `@knolo/core/kite` entry. The\nroot entry does not load it. `6.2.4` publishes `checkKnowledgePublishV5` and\n`verifyKnoloReceiptBundleV1`. `6.2.5` caps V5 CBOR array and map nesting at\n32 in the TypeScript reader. `6.2.6` stamps the lease recovery, CBOR bigint bounds, KITE date and certificate checks, merge view keys, analyzer profile checks, and the file URL mount. `6.2.7` stamps the `data:` mount block and the encoded NUL file URL reject. npm `latest` is `6.2.7`.",
+              "start": 0,
+              "end": 1217,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-2000a81a2db2691d6445fa35bab007bb5b12b6078d522f1d24828d2df08fa53c"
+            }
+          ]
+        },
+        "launcher": {
+          "request": {
+            "query": "launcher",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-2d61ff12fe1908d16a08a3ab80d25231deee58c54a07206931081fbf4cd878b5",
+              "excerpt": "source: skills/box/SKILL.md\nlocator: lines 5-12\n\n# Knolo box\n`@knolo/box` turns a host agent's local skills into a pinned V5 Knowledge\nImage and starts the existing read-only `knolo-mcp` server as one process.\nIt is a builder and a launcher. It does not proxy JSON-RPC, and it does not\ncall a model.\n\nnpm `latest` is `@knolo/box@0.1.2` and includes `export`. `@knolo/box@0.1.1` includes `ensure-fresh` and has no `export` command. From this repository, after the workspace build:",
+              "start": 0,
+              "end": 479,
+              "match": "all",
+              "planRoot": "sha256-7b365a8d6b757ea8311ecc782b3a6da388443ba199b062c330e1fbbdebf367d9",
+              "resultRoot": "sha256-7ab78683332bf086e66f230456db0d0cd74b0c1a950cb4c5400ec6ec90e4f1ed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "add": [
+        "cli"
+      ],
+      "pin": {
+        "sha256": "294ebd786767257a8a0b3058d626a186b1b96612980d76da7bcc1101bd7716d0",
+        "stateRoot": "sha256-260676b3251cdc83a8428ddabc02bcb89af66b6a7a1c5da2486be19f74618e3e",
+        "bytes": 8468,
+        "chunks": 6
+      },
+      "queries": {
+        "verify": {
+          "request": {
+            "query": "knolo verify",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-4aff00fd485879bdae0aa4457ca27999b52c0a2f21726d347a7f4fa083a872f4",
+              "excerpt": "source: skills/core/SKILL.md\nlocator: lines 5-20\n\n# Knolo core\nAgents use `@knolo/core` to pack, mount, and verify knowledge they share.\nThe image is a portable file. The pin is its digest. A receipt is an\nintegrity check. It does not mean a claim is proven.\n\n**Package `6.2.7`.** The Version 4 contract remains the pack surface: v4\npacks, analyzer profiles, deterministic retrieval plans, verifiable receipts,\nevidence spans, and TrustBench conformance. `6.2.1` adds optional `textQuery`\nplans. A plan with `textQuery` matches whole words. An EQL `SEARCH` plan\nwithout `textQuery` still requires every term as a substring, in object id\norder. `6.2.2` adds the direct exchange and capsule helpers used by\n`@knolo/exchange`. `6.2.3` adds the optional `@knolo/core/kite` entry. The\nroot entry does not load it. `6.2.4` publishes `checkKnowledgePublishV5` and\n`verifyKnoloReceiptBundleV1`. `6.2.5` caps V5 CBOR array and map nesting at\n32 in the TypeScript reader. `6.2.6` stamps the lease recovery, CBOR bigint bounds, KITE date and certificate checks, merge view keys, analyzer profile checks, and the file URL mount. `6.2.7` stamps the `data:` mount block and the encoded NUL file URL reject. npm `latest` is `6.2.7`.",
+              "start": 0,
+              "end": 1217,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-f1bfb9bb4c8a64565460835a305fdc9f9f2876594c6fb05b96a9dabf9aa49ce4"
+            }
+          ]
+        },
+        "launcher": {
+          "request": {
+            "query": "launcher",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-2d61ff12fe1908d16a08a3ab80d25231deee58c54a07206931081fbf4cd878b5",
+              "excerpt": "source: skills/box/SKILL.md\nlocator: lines 5-12\n\n# Knolo box\n`@knolo/box` turns a host agent's local skills into a pinned V5 Knowledge\nImage and starts the existing read-only `knolo-mcp` server as one process.\nIt is a builder and a launcher. It does not proxy JSON-RPC, and it does not\ncall a model.\n\nnpm `latest` is `@knolo/box@0.1.2` and includes `export`. `@knolo/box@0.1.1` includes `ensure-fresh` and has no `export` command. From this repository, after the workspace build:",
+              "start": 0,
+              "end": 479,
+              "match": "all",
+              "planRoot": "sha256-7b365a8d6b757ea8311ecc782b3a6da388443ba199b062c330e1fbbdebf367d9",
+              "resultRoot": "sha256-4282cc4405687cf7ceff8cf0958161cffb3185b86996a60d950ff59128eff30a"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "add": [
+        "mcp"
+      ],
+      "pin": {
+        "sha256": "4191e574dc485c56488aeba5f63b7a882dfd4fe2fc0ff232f822786b1cd91298",
+        "stateRoot": "sha256-0999e52eccf62cadbf527b886861c4d42f32ce57d781e45d8cecdc5f65835783",
+        "bytes": 8737,
+        "chunks": 6
+      },
+      "queries": {
+        "verify": {
+          "request": {
+            "query": "knolo verify",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-0f44aa836a9b8fa9f3491be899d5acfd85225df2a0fc4f7b4d33448511f5ac93",
+              "excerpt": "source: skills/mcp/SKILL.md\nlocator: lines 5-23\n\n# Knolo mcp\n`@knolo/mcp` is how an agent consumes knowledge another agent shared. It is\na read-only [MCP](https://modelcontextprotocol.io) server for a pinned Knolo\nV5 Knowledge Image. It exposes `knolo_search`, `knolo_get`, `knolo_verify`,\nand `knolo_status`, the same four tools as `@knolo/openclaw`. Pins, policy\nchecks, and query receipts come from `@knolo/tools`. When at least one mount\nincludes a `kar` block, the server also exposes `knolo_kar_evaluate`,\n`knolo_kar_verify`, and `knolo_cortex_verify`. A mount with an empty `kite`\nblock also exposes `knolo_kite_evaluate` and `knolo_kite_verify`.\n\nThe server speaks stdio only. It does not download images, open a runtime\nnetwork connection, write or compile knowledge, or expose MCP resources or\nprompts. Install and pin each image before starting it. A hash, state-root,\nor policy-root mismatch exits non-zero before the MCP connection starts.\nOptional mount fields `builtAt`, `sourceDigest`, and `sourceRoots`, plus\n`grokHome`, let `knolo_status` and `knolo_verify` report a stale source tree.\nWithout those fields the status object stays `imageId`, `stateRoot`, `source`,\nand `status`. A stale source does not make a matching pin invalid.",
+              "start": 0,
+              "end": 1249,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-993f374213a7b43e097d2a0ed2a5da6e7c4681acfa319d64865159c25f29ad69"
+            },
+            {
+              "objectId": "sha256-4aff00fd485879bdae0aa4457ca27999b52c0a2f21726d347a7f4fa083a872f4",
+              "excerpt": "source: skills/core/SKILL.md\nlocator: lines 5-20\n\n# Knolo core\nAgents use `@knolo/core` to pack, mount, and verify knowledge they share.\nThe image is a portable file. The pin is its digest. A receipt is an\nintegrity check. It does not mean a claim is proven.\n\n**Package `6.2.7`.** The Version 4 contract remains the pack surface: v4\npacks, analyzer profiles, deterministic retrieval plans, verifiable receipts,\nevidence spans, and TrustBench conformance. `6.2.1` adds optional `textQuery`\nplans. A plan with `textQuery` matches whole words. An EQL `SEARCH` plan\nwithout `textQuery` still requires every term as a substring, in object id\norder. `6.2.2` adds the direct exchange and capsule helpers used by\n`@knolo/exchange`. `6.2.3` adds the optional `@knolo/core/kite` entry. The\nroot entry does not load it. `6.2.4` publishes `checkKnowledgePublishV5` and\n`verifyKnoloReceiptBundleV1`. `6.2.5` caps V5 CBOR array and map nesting at\n32 in the TypeScript reader. `6.2.6` stamps the lease recovery, CBOR bigint bounds, KITE date and certificate checks, merge view keys, analyzer profile checks, and the file URL mount. `6.2.7` stamps the `data:` mount block and the encoded NUL file URL reject. npm `latest` is `6.2.7`.",
+              "start": 0,
+              "end": 1217,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-993f374213a7b43e097d2a0ed2a5da6e7c4681acfa319d64865159c25f29ad69"
+            }
+          ]
+        },
+        "launcher": {
+          "request": {
+            "query": "launcher",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-2d61ff12fe1908d16a08a3ab80d25231deee58c54a07206931081fbf4cd878b5",
+              "excerpt": "source: skills/box/SKILL.md\nlocator: lines 5-12\n\n# Knolo box\n`@knolo/box` turns a host agent's local skills into a pinned V5 Knowledge\nImage and starts the existing read-only `knolo-mcp` server as one process.\nIt is a builder and a launcher. It does not proxy JSON-RPC, and it does not\ncall a model.\n\nnpm `latest` is `@knolo/box@0.1.2` and includes `export`. `@knolo/box@0.1.1` includes `ensure-fresh` and has no `export` command. From this repository, after the workspace build:",
+              "start": 0,
+              "end": 479,
+              "match": "all",
+              "planRoot": "sha256-7b365a8d6b757ea8311ecc782b3a6da388443ba199b062c330e1fbbdebf367d9",
+              "resultRoot": "sha256-f0300bf92a6193123b9daada4f4607279ba0e35e9f1b0ecc405a37af1854b19b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "add": [
+        "tools"
+      ],
+      "pin": {
+        "sha256": "15cbd3b048e7d39f25e00e601b13bf09338014039a0f442e79eefed850d9066a",
+        "stateRoot": "sha256-73a00e52d608362424db80d2fe7b05bd119c155b49ed1bd5d13c75f36616ad37",
+        "bytes": 8712,
+        "chunks": 6
+      },
+      "queries": {
+        "verify": {
+          "request": {
+            "query": "knolo verify",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-e61647378166c0e1b2055dab32ebeb38172e53ee0e71e79aa438b37ef2505e22",
+              "excerpt": "source: skills/tools/SKILL.md\nlocator: lines 5-25\n\n# Knolo tools\n`@knolo/tools` is the host-agnostic service behind Knolo's read-only adapters.\n`@knolo/openclaw`, `@knolo/mcp`, `@knolo/ai-sdk`, and `@knolo/mastra` import it. The package pins a local V5\nKnowledge Image by file SHA-256 and state root, checks the policy root at\nload, and writes a replayable query receipt before search results are\nreturned.\n\nCaller identity is an argument of `search`, `get`, `verify`, `status`, and\n`readAuthorizedMount`. The host must supply that identity from its own\nconfiguration or attestation. Tool arguments are not a caller.\n\n`readAuthorizedMount` returns the mounted image after the caller is allowed\nand the mount principal may query `chunk` objects. Deny wins, then allow,\nthen the policy default. `writeEvidenceReceipt` appends\n`knolo-mcp-evidence-receipt-v1` in the same audit directory. Those receipt\nids use the `er_` prefix. Query receipts stay `openclaw-knolo-query-v1` and\n`qr_`. An unwritable audit directory fails the write with `AUDIT_UNAVAILABLE`\nand the host returns no result. Mount failures use `ACCESS_DENIED`,\n`IMAGE_INVALID`, `IMAGE_UNAVAILABLE`, `NOT_FOUND`, `QUERY_INVALID`, or\n`STATE_ROOT_MISMATCH`.",
+              "start": 0,
+              "end": 1214,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-080afe027624941f1a5b6877554ba0bada30ebc09540f0c8fef90ee6b49aa421"
+            },
+            {
+              "objectId": "sha256-4aff00fd485879bdae0aa4457ca27999b52c0a2f21726d347a7f4fa083a872f4",
+              "excerpt": "source: skills/core/SKILL.md\nlocator: lines 5-20\n\n# Knolo core\nAgents use `@knolo/core` to pack, mount, and verify knowledge they share.\nThe image is a portable file. The pin is its digest. A receipt is an\nintegrity check. It does not mean a claim is proven.\n\n**Package `6.2.7`.** The Version 4 contract remains the pack surface: v4\npacks, analyzer profiles, deterministic retrieval plans, verifiable receipts,\nevidence spans, and TrustBench conformance. `6.2.1` adds optional `textQuery`\nplans. A plan with `textQuery` matches whole words. An EQL `SEARCH` plan\nwithout `textQuery` still requires every term as a substring, in object id\norder. `6.2.2` adds the direct exchange and capsule helpers used by\n`@knolo/exchange`. `6.2.3` adds the optional `@knolo/core/kite` entry. The\nroot entry does not load it. `6.2.4` publishes `checkKnowledgePublishV5` and\n`verifyKnoloReceiptBundleV1`. `6.2.5` caps V5 CBOR array and map nesting at\n32 in the TypeScript reader. `6.2.6` stamps the lease recovery, CBOR bigint bounds, KITE date and certificate checks, merge view keys, analyzer profile checks, and the file URL mount. `6.2.7` stamps the `data:` mount block and the encoded NUL file URL reject. npm `latest` is `6.2.7`.",
+              "start": 0,
+              "end": 1217,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-080afe027624941f1a5b6877554ba0bada30ebc09540f0c8fef90ee6b49aa421"
+            }
+          ]
+        },
+        "launcher": {
+          "request": {
+            "query": "launcher",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-2d61ff12fe1908d16a08a3ab80d25231deee58c54a07206931081fbf4cd878b5",
+              "excerpt": "source: skills/box/SKILL.md\nlocator: lines 5-12\n\n# Knolo box\n`@knolo/box` turns a host agent's local skills into a pinned V5 Knowledge\nImage and starts the existing read-only `knolo-mcp` server as one process.\nIt is a builder and a launcher. It does not proxy JSON-RPC, and it does not\ncall a model.\n\nnpm `latest` is `@knolo/box@0.1.2` and includes `export`. `@knolo/box@0.1.1` includes `ensure-fresh` and has no `export` command. From this repository, after the workspace build:",
+              "start": 0,
+              "end": 479,
+              "match": "all",
+              "planRoot": "sha256-7b365a8d6b757ea8311ecc782b3a6da388443ba199b062c330e1fbbdebf367d9",
+              "resultRoot": "sha256-b2db6607f6a569090c3450c12fb7eb8ec2cab0c736ee06cc17ebc9738b62d607"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "add": [
+        "cli",
+        "mcp"
+      ],
+      "pin": {
+        "sha256": "75130c5cc662b805ba74c5f5edbf228fed40d889b32ac95c82182542ea03a3a5",
+        "stateRoot": "sha256-2bd7db1702c8afe4ab7d6df1b6294f9ad8951beb3961aad3cd1f4c6d3daaeaae",
+        "bytes": 11254,
+        "chunks": 8
+      },
+      "queries": {
+        "verify": {
+          "request": {
+            "query": "knolo verify",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-0f44aa836a9b8fa9f3491be899d5acfd85225df2a0fc4f7b4d33448511f5ac93",
+              "excerpt": "source: skills/mcp/SKILL.md\nlocator: lines 5-23\n\n# Knolo mcp\n`@knolo/mcp` is how an agent consumes knowledge another agent shared. It is\na read-only [MCP](https://modelcontextprotocol.io) server for a pinned Knolo\nV5 Knowledge Image. It exposes `knolo_search`, `knolo_get`, `knolo_verify`,\nand `knolo_status`, the same four tools as `@knolo/openclaw`. Pins, policy\nchecks, and query receipts come from `@knolo/tools`. When at least one mount\nincludes a `kar` block, the server also exposes `knolo_kar_evaluate`,\n`knolo_kar_verify`, and `knolo_cortex_verify`. A mount with an empty `kite`\nblock also exposes `knolo_kite_evaluate` and `knolo_kite_verify`.\n\nThe server speaks stdio only. It does not download images, open a runtime\nnetwork connection, write or compile knowledge, or expose MCP resources or\nprompts. Install and pin each image before starting it. A hash, state-root,\nor policy-root mismatch exits non-zero before the MCP connection starts.\nOptional mount fields `builtAt`, `sourceDigest`, and `sourceRoots`, plus\n`grokHome`, let `knolo_status` and `knolo_verify` report a stale source tree.\nWithout those fields the status object stays `imageId`, `stateRoot`, `source`,\nand `status`. A stale source does not make a matching pin invalid.",
+              "start": 0,
+              "end": 1249,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-74df62f5506ce6c39380a7c60b3eb3ff731bf6cb16b9d4571f5b0aba61077a0c"
+            },
+            {
+              "objectId": "sha256-4aff00fd485879bdae0aa4457ca27999b52c0a2f21726d347a7f4fa083a872f4",
+              "excerpt": "source: skills/core/SKILL.md\nlocator: lines 5-20\n\n# Knolo core\nAgents use `@knolo/core` to pack, mount, and verify knowledge they share.\nThe image is a portable file. The pin is its digest. A receipt is an\nintegrity check. It does not mean a claim is proven.\n\n**Package `6.2.7`.** The Version 4 contract remains the pack surface: v4\npacks, analyzer profiles, deterministic retrieval plans, verifiable receipts,\nevidence spans, and TrustBench conformance. `6.2.1` adds optional `textQuery`\nplans. A plan with `textQuery` matches whole words. An EQL `SEARCH` plan\nwithout `textQuery` still requires every term as a substring, in object id\norder. `6.2.2` adds the direct exchange and capsule helpers used by\n`@knolo/exchange`. `6.2.3` adds the optional `@knolo/core/kite` entry. The\nroot entry does not load it. `6.2.4` publishes `checkKnowledgePublishV5` and\n`verifyKnoloReceiptBundleV1`. `6.2.5` caps V5 CBOR array and map nesting at\n32 in the TypeScript reader. `6.2.6` stamps the lease recovery, CBOR bigint bounds, KITE date and certificate checks, merge view keys, analyzer profile checks, and the file URL mount. `6.2.7` stamps the `data:` mount block and the encoded NUL file URL reject. npm `latest` is `6.2.7`.",
+              "start": 0,
+              "end": 1217,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-74df62f5506ce6c39380a7c60b3eb3ff731bf6cb16b9d4571f5b0aba61077a0c"
+            }
+          ]
+        },
+        "launcher": {
+          "request": {
+            "query": "launcher",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-2d61ff12fe1908d16a08a3ab80d25231deee58c54a07206931081fbf4cd878b5",
+              "excerpt": "source: skills/box/SKILL.md\nlocator: lines 5-12\n\n# Knolo box\n`@knolo/box` turns a host agent's local skills into a pinned V5 Knowledge\nImage and starts the existing read-only `knolo-mcp` server as one process.\nIt is a builder and a launcher. It does not proxy JSON-RPC, and it does not\ncall a model.\n\nnpm `latest` is `@knolo/box@0.1.2` and includes `export`. `@knolo/box@0.1.1` includes `ensure-fresh` and has no `export` command. From this repository, after the workspace build:",
+              "start": 0,
+              "end": 479,
+              "match": "all",
+              "planRoot": "sha256-7b365a8d6b757ea8311ecc782b3a6da388443ba199b062c330e1fbbdebf367d9",
+              "resultRoot": "sha256-99c6d7d97e1aaeae685b5dd47f07e9ce2d6ad31759645c91a94e81e20ecf0b92"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "add": [
+        "cli",
+        "tools"
+      ],
+      "pin": {
+        "sha256": "a1ec1089a4021e65f6e86212e1ab8866990000bf400e31112c790fe4b9e80b14",
+        "stateRoot": "sha256-be0e99a0bf8a543a7f2276737cbe2eb8d93724e7e1f02c1ada9d0628098c4f80",
+        "bytes": 11229,
+        "chunks": 8
+      },
+      "queries": {
+        "verify": {
+          "request": {
+            "query": "knolo verify",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-e61647378166c0e1b2055dab32ebeb38172e53ee0e71e79aa438b37ef2505e22",
+              "excerpt": "source: skills/tools/SKILL.md\nlocator: lines 5-25\n\n# Knolo tools\n`@knolo/tools` is the host-agnostic service behind Knolo's read-only adapters.\n`@knolo/openclaw`, `@knolo/mcp`, `@knolo/ai-sdk`, and `@knolo/mastra` import it. The package pins a local V5\nKnowledge Image by file SHA-256 and state root, checks the policy root at\nload, and writes a replayable query receipt before search results are\nreturned.\n\nCaller identity is an argument of `search`, `get`, `verify`, `status`, and\n`readAuthorizedMount`. The host must supply that identity from its own\nconfiguration or attestation. Tool arguments are not a caller.\n\n`readAuthorizedMount` returns the mounted image after the caller is allowed\nand the mount principal may query `chunk` objects. Deny wins, then allow,\nthen the policy default. `writeEvidenceReceipt` appends\n`knolo-mcp-evidence-receipt-v1` in the same audit directory. Those receipt\nids use the `er_` prefix. Query receipts stay `openclaw-knolo-query-v1` and\n`qr_`. An unwritable audit directory fails the write with `AUDIT_UNAVAILABLE`\nand the host returns no result. Mount failures use `ACCESS_DENIED`,\n`IMAGE_INVALID`, `IMAGE_UNAVAILABLE`, `NOT_FOUND`, `QUERY_INVALID`, or\n`STATE_ROOT_MISMATCH`.",
+              "start": 0,
+              "end": 1214,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-d9687126332af574a6e3ee8bb31c9df8ebf9f6589deff37372aa3091be7a0380"
+            },
+            {
+              "objectId": "sha256-4aff00fd485879bdae0aa4457ca27999b52c0a2f21726d347a7f4fa083a872f4",
+              "excerpt": "source: skills/core/SKILL.md\nlocator: lines 5-20\n\n# Knolo core\nAgents use `@knolo/core` to pack, mount, and verify knowledge they share.\nThe image is a portable file. The pin is its digest. A receipt is an\nintegrity check. It does not mean a claim is proven.\n\n**Package `6.2.7`.** The Version 4 contract remains the pack surface: v4\npacks, analyzer profiles, deterministic retrieval plans, verifiable receipts,\nevidence spans, and TrustBench conformance. `6.2.1` adds optional `textQuery`\nplans. A plan with `textQuery` matches whole words. An EQL `SEARCH` plan\nwithout `textQuery` still requires every term as a substring, in object id\norder. `6.2.2` adds the direct exchange and capsule helpers used by\n`@knolo/exchange`. `6.2.3` adds the optional `@knolo/core/kite` entry. The\nroot entry does not load it. `6.2.4` publishes `checkKnowledgePublishV5` and\n`verifyKnoloReceiptBundleV1`. `6.2.5` caps V5 CBOR array and map nesting at\n32 in the TypeScript reader. `6.2.6` stamps the lease recovery, CBOR bigint bounds, KITE date and certificate checks, merge view keys, analyzer profile checks, and the file URL mount. `6.2.7` stamps the `data:` mount block and the encoded NUL file URL reject. npm `latest` is `6.2.7`.",
+              "start": 0,
+              "end": 1217,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-d9687126332af574a6e3ee8bb31c9df8ebf9f6589deff37372aa3091be7a0380"
+            }
+          ]
+        },
+        "launcher": {
+          "request": {
+            "query": "launcher",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-2d61ff12fe1908d16a08a3ab80d25231deee58c54a07206931081fbf4cd878b5",
+              "excerpt": "source: skills/box/SKILL.md\nlocator: lines 5-12\n\n# Knolo box\n`@knolo/box` turns a host agent's local skills into a pinned V5 Knowledge\nImage and starts the existing read-only `knolo-mcp` server as one process.\nIt is a builder and a launcher. It does not proxy JSON-RPC, and it does not\ncall a model.\n\nnpm `latest` is `@knolo/box@0.1.2` and includes `export`. `@knolo/box@0.1.1` includes `ensure-fresh` and has no `export` command. From this repository, after the workspace build:",
+              "start": 0,
+              "end": 479,
+              "match": "all",
+              "planRoot": "sha256-7b365a8d6b757ea8311ecc782b3a6da388443ba199b062c330e1fbbdebf367d9",
+              "resultRoot": "sha256-e026a7ca04f84d4e59db809f72ccb4a701d8659b25e6f356ab6b3fd081fd78d7"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "add": [
+        "mcp",
+        "tools"
+      ],
+      "pin": {
+        "sha256": "69ee8bd775b4540bd4cbb6beed2bcc3ad434c1f484d6068479ead41f0c9bc580",
+        "stateRoot": "sha256-6ac539d663efbe146fdba63ea07ad15e33c42b24640896b648690478de65af12",
+        "bytes": 11498,
+        "chunks": 8
+      },
+      "queries": {
+        "verify": {
+          "request": {
+            "query": "knolo verify",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": false,
+          "hits": [
+            {
+              "objectId": "sha256-0f44aa836a9b8fa9f3491be899d5acfd85225df2a0fc4f7b4d33448511f5ac93",
+              "excerpt": "source: skills/mcp/SKILL.md\nlocator: lines 5-23\n\n# Knolo mcp\n`@knolo/mcp` is how an agent consumes knowledge another agent shared. It is\na read-only [MCP](https://modelcontextprotocol.io) server for a pinned Knolo\nV5 Knowledge Image. It exposes `knolo_search`, `knolo_get`, `knolo_verify`,\nand `knolo_status`, the same four tools as `@knolo/openclaw`. Pins, policy\nchecks, and query receipts come from `@knolo/tools`. When at least one mount\nincludes a `kar` block, the server also exposes `knolo_kar_evaluate`,\n`knolo_kar_verify`, and `knolo_cortex_verify`. A mount with an empty `kite`\nblock also exposes `knolo_kite_evaluate` and `knolo_kite_verify`.\n\nThe server speaks stdio only. It does not download images, open a runtime\nnetwork connection, write or compile knowledge, or expose MCP resources or\nprompts. Install and pin each image before starting it. A hash, state-root,\nor policy-root mismatch exits non-zero before the MCP connection starts.\nOptional mount fields `builtAt`, `sourceDigest`, and `sourceRoots`, plus\n`grokHome`, let `knolo_status` and `knolo_verify` report a stale source tree.\nWithout those fields the status object stays `imageId`, `stateRoot`, `source`,\nand `status`. A stale source does not make a matching pin invalid.",
+              "start": 0,
+              "end": 1249,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-0edeec93529203fab7b0311c7736498fcbf53df9032fe9876fcbc20fc6953f1d"
+            },
+            {
+              "objectId": "sha256-e61647378166c0e1b2055dab32ebeb38172e53ee0e71e79aa438b37ef2505e22",
+              "excerpt": "source: skills/tools/SKILL.md\nlocator: lines 5-25\n\n# Knolo tools\n`@knolo/tools` is the host-agnostic service behind Knolo's read-only adapters.\n`@knolo/openclaw`, `@knolo/mcp`, `@knolo/ai-sdk`, and `@knolo/mastra` import it. The package pins a local V5\nKnowledge Image by file SHA-256 and state root, checks the policy root at\nload, and writes a replayable query receipt before search results are\nreturned.\n\nCaller identity is an argument of `search`, `get`, `verify`, `status`, and\n`readAuthorizedMount`. The host must supply that identity from its own\nconfiguration or attestation. Tool arguments are not a caller.\n\n`readAuthorizedMount` returns the mounted image after the caller is allowed\nand the mount principal may query `chunk` objects. Deny wins, then allow,\nthen the policy default. `writeEvidenceReceipt` appends\n`knolo-mcp-evidence-receipt-v1` in the same audit directory. Those receipt\nids use the `er_` prefix. Query receipts stay `openclaw-knolo-query-v1` and\n`qr_`. An unwritable audit directory fails the write with `AUDIT_UNAVAILABLE`\nand the host returns no result. Mount failures use `ACCESS_DENIED`,\n`IMAGE_INVALID`, `IMAGE_UNAVAILABLE`, `NOT_FOUND`, `QUERY_INVALID`, or\n`STATE_ROOT_MISMATCH`.",
+              "start": 0,
+              "end": 1214,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-0edeec93529203fab7b0311c7736498fcbf53df9032fe9876fcbc20fc6953f1d"
+            }
+          ]
+        },
+        "launcher": {
+          "request": {
+            "query": "launcher",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-2d61ff12fe1908d16a08a3ab80d25231deee58c54a07206931081fbf4cd878b5",
+              "excerpt": "source: skills/box/SKILL.md\nlocator: lines 5-12\n\n# Knolo box\n`@knolo/box` turns a host agent's local skills into a pinned V5 Knowledge\nImage and starts the existing read-only `knolo-mcp` server as one process.\nIt is a builder and a launcher. It does not proxy JSON-RPC, and it does not\ncall a model.\n\nnpm `latest` is `@knolo/box@0.1.2` and includes `export`. `@knolo/box@0.1.1` includes `ensure-fresh` and has no `export` command. From this repository, after the workspace build:",
+              "start": 0,
+              "end": 479,
+              "match": "all",
+              "planRoot": "sha256-7b365a8d6b757ea8311ecc782b3a6da388443ba199b062c330e1fbbdebf367d9",
+              "resultRoot": "sha256-a16d9b59f8836bdc2ed55eed820b1dbb444ce67ebf7eca0b4cd3bf86a4034ac6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "add": [
+        "cli",
+        "mcp",
+        "tools"
+      ],
+      "pin": {
+        "sha256": "db72962ee0ae60c6f0129307f76795f61c4b44dd0d886434377786717a999cd6",
+        "stateRoot": "sha256-18aa91cdcd476d501428f7ac5f3d22676e0e53311b56fba51ed60c098a1a0ca4",
+        "bytes": 14015,
+        "chunks": 10
+      },
+      "queries": {
+        "verify": {
+          "request": {
+            "query": "knolo verify",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": false,
+          "hits": [
+            {
+              "objectId": "sha256-0f44aa836a9b8fa9f3491be899d5acfd85225df2a0fc4f7b4d33448511f5ac93",
+              "excerpt": "source: skills/mcp/SKILL.md\nlocator: lines 5-23\n\n# Knolo mcp\n`@knolo/mcp` is how an agent consumes knowledge another agent shared. It is\na read-only [MCP](https://modelcontextprotocol.io) server for a pinned Knolo\nV5 Knowledge Image. It exposes `knolo_search`, `knolo_get`, `knolo_verify`,\nand `knolo_status`, the same four tools as `@knolo/openclaw`. Pins, policy\nchecks, and query receipts come from `@knolo/tools`. When at least one mount\nincludes a `kar` block, the server also exposes `knolo_kar_evaluate`,\n`knolo_kar_verify`, and `knolo_cortex_verify`. A mount with an empty `kite`\nblock also exposes `knolo_kite_evaluate` and `knolo_kite_verify`.\n\nThe server speaks stdio only. It does not download images, open a runtime\nnetwork connection, write or compile knowledge, or expose MCP resources or\nprompts. Install and pin each image before starting it. A hash, state-root,\nor policy-root mismatch exits non-zero before the MCP connection starts.\nOptional mount fields `builtAt`, `sourceDigest`, and `sourceRoots`, plus\n`grokHome`, let `knolo_status` and `knolo_verify` report a stale source tree.\nWithout those fields the status object stays `imageId`, `stateRoot`, `source`,\nand `status`. A stale source does not make a matching pin invalid.",
+              "start": 0,
+              "end": 1249,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-fc9978c69cd581c71667bef60e189f22291b66e9452f3e7508133ebef3165d91"
+            },
+            {
+              "objectId": "sha256-e61647378166c0e1b2055dab32ebeb38172e53ee0e71e79aa438b37ef2505e22",
+              "excerpt": "source: skills/tools/SKILL.md\nlocator: lines 5-25\n\n# Knolo tools\n`@knolo/tools` is the host-agnostic service behind Knolo's read-only adapters.\n`@knolo/openclaw`, `@knolo/mcp`, `@knolo/ai-sdk`, and `@knolo/mastra` import it. The package pins a local V5\nKnowledge Image by file SHA-256 and state root, checks the policy root at\nload, and writes a replayable query receipt before search results are\nreturned.\n\nCaller identity is an argument of `search`, `get`, `verify`, `status`, and\n`readAuthorizedMount`. The host must supply that identity from its own\nconfiguration or attestation. Tool arguments are not a caller.\n\n`readAuthorizedMount` returns the mounted image after the caller is allowed\nand the mount principal may query `chunk` objects. Deny wins, then allow,\nthen the policy default. `writeEvidenceReceipt` appends\n`knolo-mcp-evidence-receipt-v1` in the same audit directory. Those receipt\nids use the `er_` prefix. Query receipts stay `openclaw-knolo-query-v1` and\n`qr_`. An unwritable audit directory fails the write with `AUDIT_UNAVAILABLE`\nand the host returns no result. Mount failures use `ACCESS_DENIED`,\n`IMAGE_INVALID`, `IMAGE_UNAVAILABLE`, `NOT_FOUND`, `QUERY_INVALID`, or\n`STATE_ROOT_MISMATCH`.",
+              "start": 0,
+              "end": 1214,
+              "match": "all",
+              "planRoot": "sha256-93c6e6bcb105c8d80994b0899852369fb13c0e1122d40eec0b76206d1fb66c92",
+              "resultRoot": "sha256-fc9978c69cd581c71667bef60e189f22291b66e9452f3e7508133ebef3165d91"
+            }
+          ]
+        },
+        "verify.wide": {
+          "request": {
+            "query": "knolo verify",
+            "limit": 3,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-0f44aa836a9b8fa9f3491be899d5acfd85225df2a0fc4f7b4d33448511f5ac93",
+              "excerpt": "source: skills/mcp/SKILL.md\nlocator: lines 5-23\n\n# Knolo mcp\n`@knolo/mcp` is how an agent consumes knowledge another agent shared. It is\na read-only [MCP](https://modelcontextprotocol.io) server for a pinned Knolo\nV5 Knowledge Image. It exposes `knolo_search`, `knolo_get`, `knolo_verify`,\nand `knolo_status`, the same four tools as `@knolo/openclaw`. Pins, policy\nchecks, and query receipts come from `@knolo/tools`. When at least one mount\nincludes a `kar` block, the server also exposes `knolo_kar_evaluate`,\n`knolo_kar_verify`, and `knolo_cortex_verify`. A mount with an empty `kite`\nblock also exposes `knolo_kite_evaluate` and `knolo_kite_verify`.\n\nThe server speaks stdio only. It does not download images, open a runtime\nnetwork connection, write or compile knowledge, or expose MCP resources or\nprompts. Install and pin each image before starting it. A hash, state-root,\nor policy-root mismatch exits non-zero before the MCP connection starts.\nOptional mount fields `builtAt`, `sourceDigest`, and `sourceRoots`, plus\n`grokHome`, let `knolo_status` and `knolo_verify` report a stale source tree.\nWithout those fields the status object stays `imageId`, `stateRoot`, `source`,\nand `status`. A stale source does not make a matching pin invalid.",
+              "start": 0,
+              "end": 1249,
+              "match": "all",
+              "planRoot": "sha256-d264824cfb355e27bdf196850c00a9e810204a5aacf8c9b5b42bf1e014b28aff",
+              "resultRoot": "sha256-a911d74106bd0abb108dceb30e86c104faedbfe6d7c3462ccc52d3bd8c669aac"
+            },
+            {
+              "objectId": "sha256-e61647378166c0e1b2055dab32ebeb38172e53ee0e71e79aa438b37ef2505e22",
+              "excerpt": "source: skills/tools/SKILL.md\nlocator: lines 5-25\n\n# Knolo tools\n`@knolo/tools` is the host-agnostic service behind Knolo's read-only adapters.\n`@knolo/openclaw`, `@knolo/mcp`, `@knolo/ai-sdk`, and `@knolo/mastra` import it. The package pins a local V5\nKnowledge Image by file SHA-256 and state root, checks the policy root at\nload, and writes a replayable query receipt before search results are\nreturned.\n\nCaller identity is an argument of `search`, `get`, `verify`, `status`, and\n`readAuthorizedMount`. The host must supply that identity from its own\nconfiguration or attestation. Tool arguments are not a caller.\n\n`readAuthorizedMount` returns the mounted image after the caller is allowed\nand the mount principal may query `chunk` objects. Deny wins, then allow,\nthen the policy default. `writeEvidenceReceipt` appends\n`knolo-mcp-evidence-receipt-v1` in the same audit directory. Those receipt\nids use the `er_` prefix. Query receipts stay `openclaw-knolo-query-v1` and\n`qr_`. An unwritable audit directory fails the write with `AUDIT_UNAVAILABLE`\nand the host returns no result. Mount failures use `ACCESS_DENIED`,\n`IMAGE_INVALID`, `IMAGE_UNAVAILABLE`, `NOT_FOUND`, `QUERY_INVALID`, or\n`STATE_ROOT_MISMATCH`.",
+              "start": 0,
+              "end": 1214,
+              "match": "all",
+              "planRoot": "sha256-d264824cfb355e27bdf196850c00a9e810204a5aacf8c9b5b42bf1e014b28aff",
+              "resultRoot": "sha256-a911d74106bd0abb108dceb30e86c104faedbfe6d7c3462ccc52d3bd8c669aac"
+            },
+            {
+              "objectId": "sha256-4aff00fd485879bdae0aa4457ca27999b52c0a2f21726d347a7f4fa083a872f4",
+              "excerpt": "source: skills/core/SKILL.md\nlocator: lines 5-20\n\n# Knolo core\nAgents use `@knolo/core` to pack, mount, and verify knowledge they share.\nThe image is a portable file. The pin is its digest. A receipt is an\nintegrity check. It does not mean a claim is proven.\n\n**Package `6.2.7`.** The Version 4 contract remains the pack surface: v4\npacks, analyzer profiles, deterministic retrieval plans, verifiable receipts,\nevidence spans, and TrustBench conformance. `6.2.1` adds optional `textQuery`\nplans. A plan with `textQuery` matches whole words. An EQL `SEARCH` plan\nwithout `textQuery` still requires every term as a substring, in object id\norder. `6.2.2` adds the direct exchange and capsule helpers used by\n`@knolo/exchange`. `6.2.3` adds the optional `@knolo/core/kite` entry. The\nroot entry does not load it. `6.2.4` publishes `checkKnowledgePublishV5` and\n`verifyKnoloReceiptBundleV1`. `6.2.5` caps V5 CBOR array and map nesting at\n32 in the TypeScript reader. `6.2.6` stamps the lease recovery, CBOR bigint bounds, KITE date and certificate checks, merge view keys, analyzer profile checks, and the file URL mount. `6.2.7` stamps the `data:` mount block and the encoded NUL file URL reject. npm `latest` is `6.2.7`.",
+              "start": 0,
+              "end": 1217,
+              "match": "all",
+              "planRoot": "sha256-d264824cfb355e27bdf196850c00a9e810204a5aacf8c9b5b42bf1e014b28aff",
+              "resultRoot": "sha256-a911d74106bd0abb108dceb30e86c104faedbfe6d7c3462ccc52d3bd8c669aac"
+            }
+          ]
+        },
+        "verify.scoped": {
+          "request": {
+            "query": "knolo verify core",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-4aff00fd485879bdae0aa4457ca27999b52c0a2f21726d347a7f4fa083a872f4",
+              "excerpt": "source: skills/core/SKILL.md\nlocator: lines 5-20\n\n# Knolo core\nAgents use `@knolo/core` to pack, mount, and verify knowledge they share.\nThe image is a portable file. The pin is its digest. A receipt is an\nintegrity check. It does not mean a claim is proven.\n\n**Package `6.2.7`.** The Version 4 contract remains the pack surface: v4\npacks, analyzer profiles, deterministic retrieval plans, verifiable receipts,\nevidence spans, and TrustBench conformance. `6.2.1` adds optional `textQuery`\nplans. A plan with `textQuery` matches whole words. An EQL `SEARCH` plan\nwithout `textQuery` still requires every term as a substring, in object id\norder. `6.2.2` adds the direct exchange and capsule helpers used by\n`@knolo/exchange`. `6.2.3` adds the optional `@knolo/core/kite` entry. The\nroot entry does not load it. `6.2.4` publishes `checkKnowledgePublishV5` and\n`verifyKnoloReceiptBundleV1`. `6.2.5` caps V5 CBOR array and map nesting at\n32 in the TypeScript reader. `6.2.6` stamps the lease recovery, CBOR bigint bounds, KITE date and certificate checks, merge view keys, analyzer profile checks, and the file URL mount. `6.2.7` stamps the `data:` mount block and the encoded NUL file URL reject. npm `latest` is `6.2.7`.",
+              "start": 0,
+              "end": 1217,
+              "match": "all",
+              "planRoot": "sha256-581c8502db223cbeb1e0933ba7b0354d774add2b805ab3451c8755081da1d0f4",
+              "resultRoot": "sha256-3b561463ace00e869a2bc0d59ccec2727027e867273154b80dc0c7780efd29f8"
+            }
+          ]
+        },
+        "launcher": {
+          "request": {
+            "query": "launcher",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-2d61ff12fe1908d16a08a3ab80d25231deee58c54a07206931081fbf4cd878b5",
+              "excerpt": "source: skills/box/SKILL.md\nlocator: lines 5-12\n\n# Knolo box\n`@knolo/box` turns a host agent's local skills into a pinned V5 Knowledge\nImage and starts the existing read-only `knolo-mcp` server as one process.\nIt is a builder and a launcher. It does not proxy JSON-RPC, and it does not\ncall a model.\n\nnpm `latest` is `@knolo/box@0.1.2` and includes `export`. `@knolo/box@0.1.1` includes `ensure-fresh` and has no `export` command. From this repository, after the workspace build:",
+              "start": 0,
+              "end": 479,
+              "match": "all",
+              "planRoot": "sha256-7b365a8d6b757ea8311ecc782b3a6da388443ba199b062c330e1fbbdebf367d9",
+              "resultRoot": "sha256-dbed08477c34ec9833740653a4cfd6703e84bf11987078f500d17f6b7c3e7197"
+            }
+          ]
+        },
+        "transport": {
+          "request": {
+            "query": "stdio",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-0f44aa836a9b8fa9f3491be899d5acfd85225df2a0fc4f7b4d33448511f5ac93",
+              "excerpt": "source: skills/mcp/SKILL.md\nlocator: lines 5-23\n\n# Knolo mcp\n`@knolo/mcp` is how an agent consumes knowledge another agent shared. It is\na read-only [MCP](https://modelcontextprotocol.io) server for a pinned Knolo\nV5 Knowledge Image. It exposes `knolo_search`, `knolo_get`, `knolo_verify`,\nand `knolo_status`, the same four tools as `@knolo/openclaw`. Pins, policy\nchecks, and query receipts come from `@knolo/tools`. When at least one mount\nincludes a `kar` block, the server also exposes `knolo_kar_evaluate`,\n`knolo_kar_verify`, and `knolo_cortex_verify`. A mount with an empty `kite`\nblock also exposes `knolo_kite_evaluate` and `knolo_kite_verify`.\n\nThe server speaks stdio only. It does not download images, open a runtime\nnetwork connection, write or compile knowledge, or expose MCP resources or\nprompts. Install and pin each image before starting it. A hash, state-root,\nor policy-root mismatch exits non-zero before the MCP connection starts.\nOptional mount fields `builtAt`, `sourceDigest`, and `sourceRoots`, plus\n`grokHome`, let `knolo_status` and `knolo_verify` report a stale source tree.\nWithout those fields the status object stays `imageId`, `stateRoot`, `source`,\nand `status`. A stale source does not make a matching pin invalid.",
+              "start": 0,
+              "end": 1249,
+              "match": "all",
+              "planRoot": "sha256-2d1de6ab5e0a396e5cc3efcfacf672d12528b2a1cd981bbc93b34a0f125d1f92",
+              "resultRoot": "sha256-ccea70880e7b238075ea6866053b9156f7d10310e3eed6a5113b8a6ff5a65691"
+            }
+          ]
+        },
+        "identity": {
+          "request": {
+            "query": "tool arguments",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-e61647378166c0e1b2055dab32ebeb38172e53ee0e71e79aa438b37ef2505e22",
+              "excerpt": "source: skills/tools/SKILL.md\nlocator: lines 5-25\n\n# Knolo tools\n`@knolo/tools` is the host-agnostic service behind Knolo's read-only adapters.\n`@knolo/openclaw`, `@knolo/mcp`, `@knolo/ai-sdk`, and `@knolo/mastra` import it. The package pins a local V5\nKnowledge Image by file SHA-256 and state root, checks the policy root at\nload, and writes a replayable query receipt before search results are\nreturned.\n\nCaller identity is an argument of `search`, `get`, `verify`, `status`, and\n`readAuthorizedMount`. The host must supply that identity from its own\nconfiguration or attestation. Tool arguments are not a caller.\n\n`readAuthorizedMount` returns the mounted image after the caller is allowed\nand the mount principal may query `chunk` objects. Deny wins, then allow,\nthen the policy default. `writeEvidenceReceipt` appends\n`knolo-mcp-evidence-receipt-v1` in the same audit directory. Those receipt\nids use the `er_` prefix. Query receipts stay `openclaw-knolo-query-v1` and\n`qr_`. An unwritable audit directory fails the write with `AUDIT_UNAVAILABLE`\nand the host returns no result. Mount failures use `ACCESS_DENIED`,\n`IMAGE_INVALID`, `IMAGE_UNAVAILABLE`, `NOT_FOUND`, `QUERY_INVALID`, or\n`STATE_ROOT_MISMATCH`.",
+              "start": 0,
+              "end": 1214,
+              "match": "all",
+              "planRoot": "sha256-f33f76dab174e81635369e06944e822a5f489bd977a44f3c79ae35ee1a07a02a",
+              "resultRoot": "sha256-aebe4255de87134037252642397820d3697d77c3e07ed49e471c01fc93e45e99"
+            }
+          ]
+        },
+        "publish": {
+          "request": {
+            "query": "skill publish",
+            "limit": 2,
+            "imageIds": [
+              "skills"
+            ]
+          },
+          "ok": true,
+          "hits": [
+            {
+              "objectId": "sha256-2f47d28c7d32f2fdab31f971a0e11e2d5efef9fb96727ae5b04512ffe6819158",
+              "excerpt": "source: skills/cli/SKILL.md\nlocator: lines 5-22\n\n# Knolo cli\n`@knolo/cli` is how an agent publishes, pins, and installs shared knowledge.\nHub knowledge packs use `knolo publish` and `knolo add`. Skill packs use\n`knolo skill pack`, `knolo skill publish`, and `knolo skill install`. The\npin is the digest. A receipt is an integrity check. It does not mean a\nclaim is proven.\n\nThe CLI preserves the Knolo V4 pack workflow and adds explicit V5 Knowledge\nImage inspection and querying. Normal builds emit V4; the ICP legacy build path explicitly\nemits V3 until the canister gains a V4 profile. V5 Studio output is a verified\nmanagement snapshot, not a mutation interface.\n\nThe CLI also exposes opt-in VQF-1 physical transcodes for V5 images. `v5\ncompress` supports the `fast`, `balanced`, and `max` profiles, while `v5\ndecompress` restores ordinary required segments. VQF preserves logical roots;\nthe format is still draft and compressed object/event images require a VQF-aware\nreader.",
+              "start": 0,
+              "end": 980,
+              "match": "all",
+              "planRoot": "sha256-30675bd08202b73aa7b769156ffb5df452960b765ef5374a5b9560f0c65755f0",
+              "resultRoot": "sha256-282ccc9b969be0b689ffb4d45af4b246be06c0e1ef01fbb44bfc0efb4927b053"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decision": {
+    "minimalFailures": {
+      "verify": [
+        [
+          "mcp",
+          "tools"
+        ]
+      ],
+      "launcher": []
+    },
+    "unresolved": [],
+    "status": "REVIEW_PATCH",
+    "patch": {
+      "verify": {
+        "query": "knolo verify core",
+        "limit": 2,
+        "imageIds": [
+          "skills"
+        ]
+      }
+    }
+  }
+}

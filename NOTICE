@@ -1,0 +1,12 @@
+PairCheck 0.4.0
+Created by an AI coding agent using the PairCheck v3 isolated Knolo launcher as a starting point.
+
+Knolo package documentation by Hive Forensics AI Inc. Corp R&D and contributors
+https://github.com/HiveForensics-AI/knolo-core
+Apache License 2.0, reproduced in LICENSE.
+
+Modified works in docs/*/SKILL.md and their V5 images and excerpts
+The original README headings were replaced with skill frontmatter and headings.
+Only the opening body paragraphs were retained. Package names, versions and
+paragraph counts are listed in EVIDENCE.md. All extracted text describes the
+locked versions, including any historical references to npm latest.

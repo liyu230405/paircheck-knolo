@@ -1,0 +1,14 @@
+{
+  "base": ["box","core"],
+  "add": ["cli","mcp","tools"],
+  "limit": 2,
+  "protect": [
+    ["verify","knolo verify core","core","pack, mount, and verify knowledge"],
+    ["launcher","launcher","box","It is a builder and a launcher."]
+  ],
+  "require": [
+    ["transport","stdio","mcp","The server speaks stdio only."],
+    ["identity","tool arguments","tools","Tool arguments are not a caller."],
+    ["publish","skill publish","cli","knolo skill publish"]
+  ]
+}

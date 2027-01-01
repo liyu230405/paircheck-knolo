@@ -1,0 +1,50 @@
+
+> paircheck-knolo@0.4.0 demo
+> python3 demo.py
+
+verify.wide 3680 excerpt bytes
+verify.scoped 1217 excerpt bytes
+Oracle passed: upstream excerpts, all subsets, expected interaction and repair.
+contract.json
+MISS verify knolo verify
+PASS launcher launcher
+PASS transport stdio
+PASS identity tool arguments
+PASS publish skill publish
+reviewed.json
+PASS verify knolo verify core
+PASS launcher launcher
+PASS transport stdio
+PASS identity tool arguments
+PASS publish skill publish
+Fresh matrix matched and portable receipts verified and cited.
+0 +(baseline)
+   verify OK ['core'] 1217 bytes
+   launcher OK ['box'] 479 bytes
+1 +cli
+   verify OK ['core'] 1217 bytes
+   launcher OK ['box'] 479 bytes
+2 +mcp
+   verify OK ['mcp', 'core'] 2466 bytes
+   launcher OK ['box'] 479 bytes
+3 +tools
+   verify OK ['tools', 'core'] 2431 bytes
+   launcher OK ['box'] 479 bytes
+4 +cli,mcp
+   verify OK ['mcp', 'core'] 2466 bytes
+   launcher OK ['box'] 479 bytes
+5 +cli,tools
+   verify OK ['tools', 'core'] 2431 bytes
+   launcher OK ['box'] 479 bytes
+6 +mcp,tools
+   verify MISS ['mcp', 'tools'] 2463 bytes
+   launcher OK ['box'] 479 bytes
+7 +cli,mcp,tools
+   verify MISS ['mcp', 'tools'] 2463 bytes
+   verify.wide OK ['mcp', 'tools', 'core'] 3680 bytes
+   verify.scoped OK ['core'] 1217 bytes
+   launcher OK ['box'] 479 bytes
+   transport OK ['mcp'] 1249 bytes
+   identity OK ['tools'] 1214 bytes
+   publish OK ['cli'] 980 bytes
+{'minimalFailures': {'verify': [['mcp', 'tools']], 'launcher': []}, 'unresolved': [], 'status': 'REVIEW_PATCH', 'patch': {'verify': {'query': 'knolo verify core', 'limit': 2, 'imageIds': ['skills']}}}

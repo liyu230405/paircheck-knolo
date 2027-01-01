@@ -1,42 +1,31 @@
-# PairCheck — portable comparison rules for incomplete binary evaluations
+# PairCheck • Which two additions broke search?
 
-**Original Lane 3 submission for the Knolo Open-Source Challenge.** All data, rule notes and code are synthetic/original. An OpenAI AI coding assistant produced and tested the work on behalf of the human entrant, `@liyu230405`, who approved the publication and submission under Apache-2.0. No private data, memories, transcripts, employer or research materials are included.
+A host asks `knolo verify` for the Core package's pack/mount/verify guidance. It can take two hits. Each new guide passes alone. Ship MCP and Tools together and Core disappears, even though the receipt verifies.
 
-## Why this matters
-A classifier completes all 8 tasks with 6 correct. Another completes 3 and is right on all 3. The latter's observed 100% does not establish a full-benchmark win over 75%. Its accuracy could be 3/8 through 8/8. PairCheck distinguishes the descriptive matched subset, coverage, and worst/best-case accuracy on a frozen manifest. Under a 75% paired coverage threshold it holds the ranking in this example.
+| Added to Core + Box | Returned sources in order | Core excerpt |
+|---|---|---|
+| none or CLI | Core | pass |
+| MCP, with or without CLI | MCP, Core | pass |
+| Tools, with or without CLI | Tools, Core | pass |
+| MCP + Tools, with or without CLI | MCP, Tools | **miss** |
 
-## Package
-Three reusable knowledge notes (identity, coverage, decision) are compiled into a local Knolo skills-only V5 image. A receiver mounts the exported bytes and retrieves the notes via MCP. Portable redacted query receipts verify and cite the retrieval. A separate checker independently validates manifest identity, integer counts and a worst-case full-set comparison. The rule receipt is evidence of authorized retrieval and integrity, **not** evidence of actual model performance, label correctness or authorization to deploy anything.
+PairCheck rebuilds every subset and reports all inclusion-minimal failures. Keep all five guides. Scope just this host template to `knolo verify core`. The original gate fails 1 of 5 checks. The revised gate passes all 5. Raising the limit to three also works, returning 3,680 excerpt bytes versus 1,217 for the scoped query.
 
-## Reproduce
-Download [paircheck-source.zip](paircheck-source.zip) and extract it into a fresh directory. It contains the complete source tree, test suite, pinned dependency lock, three skill definitions, and original receipt artifacts. Run the following commands from that extracted directory. The repository also exposes the exact [V5 image](skills.v5), [pin](pin.json), [demo report](demo.json) and portable receipts directly: [identity](identity.receipt.json), [coverage](coverage.receipt.json), [decision](decision.receipt.json).
+### Try it locally
 
-Requires Node 24 (tested 24.24.0), Python 3.10+ (tested 3.12), and npm registry access for the initial dependency installation. No model/API calls, no network after installation, no user home scanning. Official dependencies are pinned in package-lock.json.
+Node 24 and Python 3.10+ on Linux. For an immediate saved trace, run `python3 paircheck.py show proof`. For live verification run
 
 ```sh
 npm ci --ignore-scripts --no-audit --no-fund
-npm test
-python3 prove.py verify --out proof
-python3 prove.py build --out new-proof
+npm run demo
 ```
-The build runs in fresh temporary home directories with only the three project skill folders, uses no memory/transcript scope, exports a skills-only pack, retrieves each rule body through a local MCP receiver, exports redacted receipts, verifies/cites each, rejects six valid-but-wrong-topic receipt substitutions and rejects a one-byte pack mutation. It does not publish any data. Image bytes rebuilt twice with the same source and dependency lock matched exactly. Receipt timestamps and receipt IDs may change.
 
-`proof/demo.json` is a sample machine-readable report. To recompute it:
-```sh
-node --input-type=module -e "import {fixture,evaluate} from './paircheck.mjs';let {manifest,a,b}=fixture();console.log(JSON.stringify(evaluate(manifest,a,b),null,2))"
-```
-17 tests include all 729 combinations of two three-case partial binary prediction vectors and an independent exhaustive completion oracle for full-set rank decisions.
+The demo expects the first gate to fail, checks the new gate, rebuilds eight V5 images, compares live MCP results and rechecks 20 portable receipt bundles with CLI verify and cite. No keys or network after install. [Recorded run](RUN.txt) · [Use your own skills](GUIDE.md) · [Evidence and limitations](EVIDENCE.md)
 
-## Proof pin
-- SHA-256: `7805739777caedc80e484786deed23c08da65b408822c8a822cfa4543c0578e0`
-- State root: `sha256-b048b56eb8b6840dbe6cbbb2ab87f2fd089920957eb8b3d942ad83df71cf5dec`
+### Full image, Lane 3
 
-The extracted archive has a portable receipt, verification output, and citation output for each of `proof/identity`, `proof/coverage`, and `proof/decision`. Direct outputs: [identity verification](identity.verify.json) / [citation](identity.cite.json); [coverage verification](coverage.verify.json) / [citation](coverage.cite.json); [decision verification](decision.verify.json) / [citation](decision.cite.json). The serialized binding map is a convenience cross-check, not an external signature or trust anchor. Inspect the rules and recompute the decisions independently. The threshold is a configurable reporting policy, not a statistical guarantee. The formula assumes one binary outcome per fixed case and makes no inference beyond these cases. No confidence intervals or significance claims.
+- [skills.v5](proof/7/skills.v5) SHA-256 `db72962ee0ae60c6f0129307f76795f61c4b44dd0d886434377786717a999cd6`
+- stateRoot `sha256-18aa91cdcd476d501428f7ac5f3d22676e0e53311b56fba51ed60c098a1a0ca4`
+- Miss [verify](proof/7/verify.verify.json) · [cite](proof/7/verify.cite.json) · Repair [verify](proof/7/verify.scoped.verify.json) · [cite](proof/7/verify.scoped.cite.json)
 
-## Provenance / license
-Original PairCheck code and notes created and tested with OpenAI assistance. No code copied from other entrants. Uses published Knolo libraries; documentation referenced:
-- https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/pack-share-mount.md
-- https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/receipt-bundle.md
-- https://github.com/HiveForensics-AI/knolo-core/issues/294
-
-Licensed under Apache-2.0; see LICENSE. Dependencies retain their own licenses.
+Apache-2.0. Created by an AI coding agent. Real package excerpts, constructed release and queries. Receipts check integrity. They cannot establish truth or usefulness.
